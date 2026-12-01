@@ -53,19 +53,6 @@ export default function ProgressSection() {
                   >
                     <div className="max-w-3xl">
                       <p className="leading-7 text-[#526a68]">{workPackage.description}</p>
-                      <ul className="mt-6 space-y-5">
-                        {workPackage.tasks.map((task) => (
-                          <li key={task.number}>
-                            <h3 className="font-semibold text-[#102b29]">
-                              <span className="text-[#377197]">{task.number}</span>{" "}
-                              {task.title}
-                            </h3>
-                            {task.description && (
-                              <p className="mt-1 leading-7 text-[#526a68]">{task.description}</p>
-                            )}
-                          </li>
-                        ))}
-                      </ul>
                     </div>
                   </div>
                 )}

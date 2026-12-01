@@ -4,7 +4,7 @@ This is the responsive single-page website for the GAT4ML project. It introduces
 
 ## Requirements
 
-- Node.js 22
+- Node.js 26 is recommended (Node.js 22.12 or later is required)
 - npm (included with Node.js; dependencies are locked by [`package-lock.json`](./package-lock.json))
 
 ## Local Development

@@ -1,6 +1,6 @@
 # GAT4ML Website
 
-This is the responsive single-page website for the GAT4ML project. It introduces the project's progress, research directions, publications, team, and contact information. The website is built with React, TypeScript, Vite, and Tailwind CSS.
+This is the website for the GAT4ML project. It introduces the project's progress, research directions, publications, team, and contact information. The website is built with React, TypeScript, Vite, and Tailwind CSS.
 
 ## Requirements
 
@@ -16,7 +16,7 @@ npm install
 npm run dev
 ```
 
-The development server listens on port `8443` by default and is available at <http://localhost:8443>. Changes under `src/` trigger hot updates. Press `Ctrl+C` to stop the server.
+The development server listens on port `8443` by default and is available at <http://localhost:8443>.
 
 ## Common Commands
 
@@ -25,7 +25,6 @@ The development server listens on port `8443` by default and is available at <ht
 | `npm run dev` | Start the local development server |
 | `npm run build` | Build the production version into `dist/` |
 | `npm run preview` | Preview the built website locally |
-| `npm run format` | Format code with oxfmt |
 
 Before publishing, run:
 
@@ -55,10 +54,23 @@ vite.config.ts  Vite, React, and Tailwind CSS configuration
 
 ## Editing the Website
 
-- The page order and navigation are in `src/App.tsx`; individual section content and interactions are in `src/sections/`.
-- News, work packages, publications, and team information are in `src/data/`; the corresponding sections render this data.
-- Site-wide layout components are in `src/components/layout/`; reusable UI components are in `src/components/ui/`.
-- Global styles and fonts are in `src/index.css`; use Tailwind CSS classes for page-level styles.
-- Static files such as images belong in `public/` and can be referenced with paths beginning with `/`, for example `/GAT4ML.png`.
+- Most routine content updates only require editing a file in `src/data/`.
+- Page layout, rendering logic, and section-specific text that is not data-driven are in `src/sections/`.
+- The page order and enabled sections are in `src/App.tsx`.
+- The desktop and mobile navigation links are in `src/components/layout/SiteHeader.tsx`. Keep their labels, section IDs, and href values in sync.
+- Site-wide layout components are in `src/components/layout/`; reusable icons and headings are in `src/components/ui/`.
+- Global styles and fonts are in `src/index.css`; use Tailwind CSS classes for page-level styling.
+- Static files such as images belong in `public/`. Use paths beginning with `/`, such as `/people/new-person.jpg`, when referencing them in React components or data files.
 
-The page uses the Manrope font from Google Fonts and falls back to the system sans-serif font when offline.
+### Quick guide
+
+| Task | Main file or folder |
+| --- | --- |
+| Add or edit a news item | [`src/data/news.ts`](./src/data/news.ts) |
+| Add or edit a team member | [`src/data/team.ts`](./src/data/team.ts) and `public/people/` |
+| Update project progress | [`src/data/workPackages.ts`](./src/data/workPackages.ts) |
+| Add or edit a publication | [`src/data/publications.ts`](./src/data/publications.ts) |
+| Change About Us or Contact copy | The relevant file in [`src/sections/`](./src/sections/) |
+| Change page order or enable a section | [`src/App.tsx`](./src/App.tsx) |
+| Change navigation labels or anchors | [`src/components/layout/SiteHeader.tsx`](./src/components/layout/SiteHeader.tsx) |
+| Add or replace an image or logo | [`public/`](./public/) |

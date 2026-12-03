@@ -59,7 +59,7 @@ export default function SiteHeader() {
               { label: "ABOUT US", href: "#about-us" },
               { label: "NEWS", href: "#approach" },
               { label: "PROGRESS", href: "#progress" },
-              { label: "PUBLICATIONS", href: "#publications" },
+              // { label: "PUBLICATIONS", href: "#publications" },
               { label: "TEAM", href: "#insights" },
               { label: "CONTACT", href: "#about" },
             ].map((item) => (

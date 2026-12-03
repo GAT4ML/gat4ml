@@ -4,7 +4,7 @@ import tailwindcss from "@tailwindcss/vite";
 
 // Vite config — https://vitejs.dev/config/
 export default defineConfig({
-  base: "/gart4ml/",
+  base: "/gat4ml/",
   plugins: [react(), tailwindcss()],
   server: {
     host: "0.0.0.0",

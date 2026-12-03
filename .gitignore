@@ -11,7 +11,7 @@ logs/
 *.log
 .claude-replay.*
 .tmp-*
-doc/
+docs/
 AGENTS.md
 
 # Platform-managed agentplat state, not project source. In the

@@ -29,9 +29,9 @@ export default function SiteHeader() {
           <a className="transition-colors hover:text-[#377197]" href="#progress">
             PROGRESS
           </a>
-          <a className="transition-colors hover:text-[#377197]" href="#publications">
+          {/* <a className="transition-colors hover:text-[#377197]" href="#publications">
             PUBLICATIONS
-          </a>
+          </a> */}
           <a className="transition-colors hover:text-[#377197]" href="#insights">
             TEAM
           </a>
@@ -59,7 +59,7 @@ export default function SiteHeader() {
               { label: "ABOUT US", href: "#about-us" },
               { label: "NEWS", href: "#approach" },
               { label: "PROGRESS", href: "#progress" },
-              // { label: "PUBLICATIONS", href: "#publications" },
+              { label: "PUBLICATIONS", href: "#publications" },
               { label: "TEAM", href: "#insights" },
               { label: "CONTACT", href: "#about" },
             ].map((item) => (
